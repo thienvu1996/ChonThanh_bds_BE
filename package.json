@@ -1,0 +1,21 @@
+{
+  "name": "chonthanh_bds_be",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thienvu1996/ChonThanh_bds_BE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thienvu1996/ChonThanh_bds_BE/issues"
+  },
+  "homepage": "https://github.com/thienvu1996/ChonThanh_bds_BE#readme"
+}
